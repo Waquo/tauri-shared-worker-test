@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tauri SharedWorker reload repro</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">Tauri SharedWorker reload repro</p>
+      <h1>Ping / pong status</h1>
+      <p class="instructions">
+        The page pings a shared worker when it loads. Reload the window to run
+        the test again.
+      </p>
+      <section id="status" class="status" data-status="pending" aria-live="polite">
+        <span class="status-dot" aria-hidden="true"></span>
+        <div>
+          <strong id="status-text">Starting worker…</strong>
+          <p id="status-detail">Creating the shared worker.</p>
+        </div>
+      </section>
+      <button id="ping-button" type="button" disabled>Ping again</button>
+    </main>
+  </body>
+</html>
